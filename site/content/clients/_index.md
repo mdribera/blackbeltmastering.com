@@ -26,10 +26,10 @@ clients:
     secondLine: Sour
     image: img/sour.jpg
     attribution: Vinyl Mastering
-  - artist: Nirvana
-    secondLine: Nevermind
-    attribution: Vinyl Remastering 2022
-    image: img/nirvana-nevermind.jpg
+  - artist: Pearl Jam
+    secondLine: Ten Live
+    image: img/ten-live.png
+    attribution: Digital + Vinyl Mastering
   - artist: Gracie Abrams
     secondLine: Daughter From Hell
     image: img/gracie_abrams_-_daughter_from_hell.png
@@ -246,4 +246,16 @@ clients:
     image: img/02_Joker_OST.jpg
     secondLine: OST
     attribution: Vinyl Mastering
+  - artist: Failure
+    secondLine: Location Lost
+    image: img/failure.jpg
+    attribution: Vinyl Mastering
+  - artist: Beyoncé
+    secondLine: B'DAY (20TH ANNIVERSARY EDITION)
+    image: img/bday-20th.jpg
+    attribution: Vinyl Mastering
+  - artist: Nirvana
+    secondLine: Nevermind
+    attribution: Vinyl Remastering 2022
+    image: img/nirvana-nevermind.jpg
 ---
